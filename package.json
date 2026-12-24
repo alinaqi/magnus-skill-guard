@@ -1,0 +1,10 @@
+{
+  "name": "@magnus/skill-guard",
+  "version": "0.1.0",
+  "description": "Magnus Skill Guard — anti-malware scanner for Claude Code skills, plugins and MCP servers. Static-only, zero dependencies.",
+  "type": "module",
+  "bin": { "skill-guard": "cli/skill-guard.mjs" },
+  "scripts": { "test": "node --test" },
+  "license": "MIT",
+  "homepage": "https://magnus.palgu.ai/tools"
+}

@@ -1,0 +1,9 @@
+{
+  "name": "skill-guard",
+  "version": "0.1.0",
+  "description": "Magnus Skill Guard \u2014 scans your Claude Code skills & plugins for credential theft and other malicious patterns. Static-only; blocks high-risk new skills, scans existing ones on start.",
+  "author": {
+    "name": "Magnus by Palgu",
+    "url": "https://magnus.palgu.ai"
+  }
+}
